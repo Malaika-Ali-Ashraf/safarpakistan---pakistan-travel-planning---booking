@@ -1,0 +1,6 @@
+{
+  "name": "SafarPakistan — Pakistan Travel Planning & Booking",
+  "description": "Online travel planning, flight search, verified local guide booking, and itinerary platform across 16 destinations in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
